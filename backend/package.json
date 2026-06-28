@@ -1,0 +1,38 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Backend for Deshini Plant Nursery",
+  "keywords": [],
+  "license": "ISC",
+  "author": "GMH_Himal",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@mui/material": "^6.4.8",
+    "axios": "^1.8.4",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.13.2",
+    "nodemon": "^3.1.9",
+    "react-router-dom": "^7.4.0",
+    "stripe": "^17.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AmandaBND/Deshini-plant-nursery.git#Himal"
+  },
+  "bugs": {
+    "url": "https://github.com/AmandaBND/Deshini-plant-nursery/issues"
+  },
+  "homepage": "https://github.com/AmandaBND/Deshini-plant-nursery/tree/Himal#readme"
+}
